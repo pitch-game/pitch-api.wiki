@@ -29,7 +29,7 @@ data:
   ClientSecret: "base64-encoded-string"
 ```
 
-##Connection strings
+## Connection strings
 ```
 apiVersion: v1
 kind: Secret
