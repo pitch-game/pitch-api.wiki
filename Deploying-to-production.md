@@ -28,6 +28,20 @@ data:
   ClientId: "base64-encoded-string"
   ClientSecret: "base64-encoded-string"
 ```
+
+##Connection strings
+```
+apiVersion: v1
+kind: Secret
+metadata:
+  name: connection-strings
+type: "Opaque"
+data:
+  ServiceBus: "base64-encoded-string"
+  RabbitMQHealthCheck: "base64-encoded-string"
+  MongoDb: "base64-encoded-string"
+```
+
 ## https
 https://docs.microsoft.com/en-us/azure/aks/ingress-tls
 
