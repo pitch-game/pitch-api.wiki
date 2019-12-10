@@ -23,6 +23,5 @@ Using Visual Studio Installer ensure you have the following installed:
  1. `eval $(minikube docker-env)`
 
  ## Kubernetes
-
-1. Follow the [kubernetes setup](kubernetes-setup.md) guide.
+1. Follow the [[kubernetes setup|Kubernetes-setup]] guide.
 1. `draft up`
