@@ -1,27 +1,21 @@
 ## Prerequisites
 
-### Chocolatey
-- `choco install minikube`
+### Install
+- `choco install docker-desktop`
 - `choco install kubernetes-cli`
 - `choco install kubernetes-helm`
-- `choco install draft`
+- `choco install skaffold`
 
-### Visual Studio 2019
+### Docker desktop
+- Enable Kubernetes
 
-Using Visual Studio Installer ensure you have the following installed:
+### Kubernetes
+- Set up dashboard (optional)
 
- `Azure development > Visual Studio Tools for Kubernetes`
+### Helm
+- `helm init`
 
- ## Getting Started
- 
- in bash:
+## Getting Started
 
- 1. `helm init`
- 1. `draft init`
- 1. Create vSWitch in hyper-v manager
- 1. `minikube.exe start --vm-driver="hyperv" --hyperv-virtual-switch="Minikube Switch"`
- 1. `eval $(minikube docker-env)`
-
- ## Kubernetes
-1. Follow the [[kubernetes setup|Kubernetes-setup]] guide.
-1. `draft up`
+- cd to root of service
+- `skaffold dev`
