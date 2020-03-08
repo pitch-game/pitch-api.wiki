@@ -12,10 +12,7 @@
 ### Kubernetes
 - Set up dashboard (optional)
 
-### Helm
-- `helm init`
-
 ## Getting Started
 
-- cd to root of service
+- cd to root of repo
 - `skaffold dev`
