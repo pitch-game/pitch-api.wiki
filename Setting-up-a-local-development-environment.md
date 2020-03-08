@@ -10,7 +10,7 @@
 - Enable Kubernetes
 
 ### Kubernetes
-- Set up dashboard (optional)
+- [Set up dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/) (optional)
 
 ## Getting Started
 
