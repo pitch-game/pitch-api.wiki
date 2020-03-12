@@ -9,7 +9,7 @@ helm install --set mongodbRootPassword=example --set mongodbUsername=root --set 
 ```
 ## ingress
 ```
-helm install stable/nginx-ingress --name nginx-ingress --set rbac.create=true
+helm install --set rbac.create=true nginx-ingress bitnami/nginx-ingress-controller
 ```
 ```
 ./k8s/helm/ingress.yaml
