@@ -1,6 +1,7 @@
 ## rabbitmq
 ```
-helm install --name rabbitmq --set rabbitmq.username=test,rabbitmq.password=test stable/rabbitmq
+helm repo add bitnami https://charts.bitnami.com/bitnami
+helm install --set rabbitmq.username=test --set rabbitmq.password=test rabbitmq bitnami/rabbitmq
 ```
 ## mongodb
 ```
