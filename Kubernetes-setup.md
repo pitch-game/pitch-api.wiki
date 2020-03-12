@@ -14,6 +14,17 @@ helm install --set rbac.create=true nginx-ingress bitnami/nginx-ingress-controll
 ```
 ./k8s/helm/ingress.yaml
 ```
+or for local:
+```
+apiVersion: networking.k8s.io/v1beta1
+kind: Ingress
+metadata:
+  name: test-ingress
+spec:
+  backend:
+    serviceName: api-gateway
+    servicePort: 80
+```
 
 ## Identity secret
 
