@@ -5,7 +5,7 @@ helm install --set rabbitmq.username=test --set rabbitmq.password=test rabbitmq 
 ```
 ## mongodb
 ```
-helm install --set mongodbRootPassword=example --set mongodbUsername=root --set mongodbPassword=example --set mongodbDatabase=squad mongodb bitnami/mongodb
+helm install --set mongodbRootPassword=example --set mongodbUsername=root --set mongodbPassword=example --set mongodbDatabase=squad --set volumePermissions.enabled=true mongodb bitnami/mongodb
 ```
 ## ingress
 ```
