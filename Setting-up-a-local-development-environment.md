@@ -1,10 +1,10 @@
 ## Prerequisites
 
 ### Install
-- `choco install docker-desktop`
-- `choco install kubernetes-cli`
-- `choco install kubernetes-helm`
-- `choco install skaffold`
+- `scoop install https://raw.githubusercontent.com/Ash258/scoop-Ash258/master/bucket/docker.json`
+- `scoop install kubectl`
+- `scoop install helm`
+- `scoop install skaffold`
 
 ### Docker desktop
 - Enable Kubernetes
